@@ -1,3 +1,4 @@
+
 from data import *
 def search_parking_record(ticket_id):
     for i in parking_records:
@@ -61,4 +62,5 @@ def display_highest_fee_record():
         print("Ticket :", ticket["ticket_id"])
         print("Coût le plus élevé :", cout)
         print()
+
 
